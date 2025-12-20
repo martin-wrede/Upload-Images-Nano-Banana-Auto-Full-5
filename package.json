@@ -12,7 +12,7 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
     "deploy:cloudflare": "wrangler pages deploy dist",
-    "resize": "node scripts/resize.js"
+    "resize": "node functions/scripts/resize.js"
   },
   "dependencies": {
     "react": "^19.0.0",
